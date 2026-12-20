@@ -22,8 +22,8 @@ tex-fmt crowsfoot.sty --noconfig --nowrap --tabsize 4
 rm -rf svgs
 mkdir -p svgs
 
-latexmk --lualatex --auxdir=aux examples.tex
-latexmk --latex --auxdir=aux examples.tex tmp.tex
+latexmk --lualatex --auxdir=aux  --interaction=nonstopmode --file-line-error examples.tex
+latexmk --latex --auxdir=aux --interaction=nonstopmode --file-line-error examples.tex tmp.tex
 
 rm tmp.tex
 
